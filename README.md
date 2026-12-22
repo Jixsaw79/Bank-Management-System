@@ -4,6 +4,16 @@ A menu-driven, console-based banking simulation built in **C** as a university l
 
 > **Educational project only.** This program is not connected to a real bank and is not suitable for real financial data or production use.
 
+## Contents
+
+- [Features](#features)
+- [Code organization](#code-organization)
+- [Built with](#built-with)
+- [Getting started](#getting-started)
+- [Data persistence](#data-persistence)
+- [Testing](#testing)
+- [Known limitations](#known-limitations)
+
 ## Features
 
 - Create accounts with automatically assigned account numbers
